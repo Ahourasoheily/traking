@@ -1,0 +1,97 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  display: grid;
+  place-items: center;
+  height: 100vh;
+  background-color: hsl(226, 43%, 10%);
+}
+.dashbord {
+  grid-template-columns: 1fr 1fr 1fr;
+  display: grid;
+  gap: 30px;
+}
+.work {
+  width: 255px;
+  background-color: orange;
+  border-radius: 0.75rem;
+  height: 235px;
+  
+}
+.top {
+  height: 40px;
+  width: 100%;
+  
+}
+.card {
+  background-color: hsl(235, 46%, 20%);
+  display: flex;
+  flex-direction: column;
+  padding: 28px;
+  border-radius: 0.75rem;
+  height: 100%;
+height: 235px;
+
+}
+.hed {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.w {
+  color: white;
+}
+.time {
+  flex-direction: column;
+  max-width: 255px;
+  align-items: start;
+  margin-top: 24px;
+ 
+}
+.hrs {
+  font-size: 56px;
+  margin-bottom: 8px;
+  color: white;
+}
+.previous {
+  font-size: 1rem;
+  color: hsl(236, 100%, 87%);
+}
+.play{
+   background-color: hsl(195, 74%, 62%); 
+   width: 255px;
+   border-radius: 0.75rem;
+   overflow: hidden;
+ 
+}
+.study{
+    width: 255px;
+    background-color: hsl(348, 100%, 68%);
+border-radius: 0.75rem;
+overflow: hidden;
+}
+.exersize{
+    width: 255px;
+    background-color: hsl(145, 58%, 55%);
+    border-radius: 0.75rem;
+    overflow: hidden;
+
+}
+   .social{
+     width: 255px;
+background-color: hsl(264, 64%, 52%);
+    border-radius: 0.75rem;
+    overflow: hidden;
+}
+
+.self{
+  width: 255px;
+    background-color: hsl(43, 84%, 65%);
+    border-radius: 0.75rem; 
+    overflow: hidden;  
+}  
+
