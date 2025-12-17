@@ -8,6 +8,7 @@ body {
   place-items: center;
   height: 100vh;
   background-color: hsl(226, 43%, 10%);
+  font-family: sans-serif;
 }
 .dashbord {
   grid-template-columns: 1fr 1fr 1fr;
@@ -93,5 +94,11 @@ background-color: hsl(264, 64%, 52%);
     background-color: hsl(43, 84%, 65%);
     border-radius: 0.75rem; 
     overflow: hidden;  
+
 }  
+.card:hover{
+  transition: all 0.5;
+ background-color: hsl(235, 29%, 33%);
+ 
+}
 
